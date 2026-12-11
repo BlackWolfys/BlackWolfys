@@ -11,7 +11,7 @@ I love digital forensics, threat intelligence and Linux security. Next, I want t
 
 **Skills and tools**
 
-- **Languages:** Bash · C · SQL / PL/SQL · Java · PHP
+- **Languages:** Bash · C · SQL / PL/SQL · Java
 - **Security tools:** Wireshark · Volatility · Nmap · Metasploit · WPScan · Nikto · MITRE ATT&CK
 - **Cloud and infrastructure:** AWS · Microsoft Azure / Entra ID · Google Cloud · Cloudflare · Terraform
 - **Platforms:** Kali Linux · Linux / Windows · TryHackMe · Hack The Box · Git / GitHub
